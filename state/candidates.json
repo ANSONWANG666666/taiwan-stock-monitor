@@ -1,451 +1,188 @@
 {
- "date": "2026-12-04",
- "candidates": [
-  {
-   "pattern": "三角收斂",
-   "entry_type": "收盤進場",
-   "base": 4220.0,
-   "price": 4220.0,
-   "swing_high": 4490.0,
-   "swing_low": 2630.0,
-   "pattern_high": 4490.0,
-   "pattern_low": 2665.0,
-   "a_rally": 0.7072243346007605,
-   "a_amp": 0.6848030018761726,
-   "tri_kind": "對稱三角",
-   "bars": 50,
-   "score": 92.4,
-   "reason": "對稱三角整理 50 天，今日帶量 1.6 倍突破上緣",
-   "code": "3661",
-   "name": "世芯-KY",
-   "date": "2026-12-04",
-   "market": "TSE",
-   "groups": [
-    "半導體"
-   ],
-   "targets": {
-    "rally": 5712.2433460076045,
-    "amp": 5664.934333958724
-   },
-   "leader_of": [
-    "半導體"
-   ]
-  },
-  {
-   "pattern": "三角收斂",
-   "entry_type": "收盤進場",
-   "base": 172.5,
-   "price": 172.5,
-   "swing_high": 174.0,
-   "swing_low": 138.5,
-   "pattern_high": 174.0,
-   "pattern_low": 132.0,
-   "a_rally": 0.256317689530686,
-   "a_amp": 0.3181818181818181,
-   "tri_kind": "對稱三角",
-   "bars": 40,
-   "score": 85.8,
-   "reason": "對稱三角整理 40 天，今日帶量 2.6 倍突破上緣",
-   "code": "4571",
-   "name": "鈞興-KY",
-   "date": "2026-12-04",
-   "market": "TSE",
-   "groups": [
-    "電機機械"
-   ],
-   "targets": {
-    "rally": 194.60740072202168,
-    "amp": 199.94318181818184
-   },
-   "leader_of": [
-    "電機機械"
-   ]
-  },
-  {
-   "pattern": "三角收斂",
-   "entry_type": "收盤進場",
-   "base": 391.5,
-   "price": 391.5,
-   "swing_high": 437.0,
-   "swing_low": 419.0,
-   "pattern_high": 437.0,
-   "pattern_low": 303.5,
-   "a_rally": 0.042959427207637235,
-   "a_amp": 0.4398682042833608,
-   "tri_kind": "對稱三角",
-   "bars": 45,
-   "score": 74.1,
-   "reason": "對稱三角整理 45 天，今日帶量 2.0 倍突破上緣",
-   "code": "4583",
-   "name": "台灣精銳",
-   "date": "2026-12-04",
-   "market": "TSE",
-   "groups": [
-    "電機機械"
-   ],
-   "targets": {
-    "rally": 399.90930787589497,
-    "amp": 477.6042009884678
-   },
-   "leader_of": []
-  },
-  {
-   "pattern": "三角收斂",
-   "entry_type": "收盤進場",
-   "base": 188.5,
-   "price": 188.5,
-   "swing_high": 204.0,
-   "swing_low": 134.0,
-   "pattern_high": 204.0,
-   "pattern_low": 160.0,
-   "a_rally": 0.5223880597014925,
-   "a_amp": 0.2749999999999999,
-   "tri_kind": "對稱三角",
-   "bars": 40,
-   "score": 71.7,
-   "reason": "對稱三角整理 40 天，今日帶量 3.1 倍突破上緣",
-   "code": "6214",
-   "name": "精誠",
-   "date": "2026-12-04",
-   "market": "TSE",
-   "groups": [
-    "資訊服務"
-   ],
-   "targets": {
-    "rally": 237.73507462686567,
-    "amp": 214.41875
-   },
-   "leader_of": []
-  },
-  {
-   "pattern": "三角收斂",
-   "entry_type": "收盤進場",
-   "base": 134.0,
-   "price": 134.0,
-   "swing_high": 126.5,
-   "swing_low": 85.5,
-   "pattern_high": 126.5,
-   "pattern_low": 93.5,
-   "a_rally": 0.47953216374269014,
-   "a_amp": 0.3529411764705883,
-   "tri_kind": "上升三角",
-   "bars": 35,
-   "score": 67.7,
-   "reason": "上升三角整理 35 天，今日帶量 3.8 倍突破上緣",
-   "code": "6416",
-   "name": "瑞祺電通",
-   "date": "2026-12-04",
-   "market": "TSE",
-   "groups": [
-    "通信網路"
-   ],
-   "targets": {
-    "rally": 166.12865497076027,
-    "amp": 157.64705882352942
-   },
-   "leader_of": []
-  }
- ],
- "observe": [
-  {
-   "pattern": "穿山二龍",
-   "entry_type": "次日開盤進場",
-   "base": 17.75,
-   "price": 17.75,
-   "swing_high": 21.1,
-   "swing_low": 11.1,
-   "pattern_high": 21.1,
-   "pattern_low": 13.7,
-   "a_rally": 0.900900900900901,
-   "a_amp": 0.5401459854014601,
-   "rally_date": "2026-11-12",
-   "break_date": "2026-11-20",
-   "score": 89.3,
-   "reason": "第1階段漲 90%（09-16→11-12），11-20 跌破 20MA，今日漲停站回",
-   "code": "1416",
-   "name": "廣豐",
-   "date": "2026-12-04",
-   "market": "TSE",
-   "groups": [
-    "其他"
-   ],
-   "targets": {
-    "rally": 25.745495495495497,
-    "amp": 22.543795620437955
-   },
-   "leader_of": []
-  }
- ],
+ "date": "2026-12-07",
+ "candidates": [],
+ "observe": [],
  "held_back": {
-  "market": 0,
-  "group": 1,
+  "market": 1,
+  "group": 2,
   "top_n": 0
  },
- "market_ok": true,
+ "market_ok": false,
  "rotations": [
-  "綠能環保：8341 連 3 天未創高，領頭羊換成 上緯投控（3708）",
-  "半導體：旺玖 連 3 天未創高，領頭羊換成 世芯-KY（3661）"
+  "運動休閒：寶成 連 3 天未創高，領頭羊換成 復盛應用（6670）",
+  "電腦週邊：事欣科 連 3 天未創高，領頭羊換成 同亨（5490）",
+  "其他電子：微端 連 3 天未創高，領頭羊換成 耕興（6146）"
  ],
- "watch": {
-  "3661": {
-   "name": "世芯-KY",
-   "market": "TSE",
-   "groups": [
-    "半導體"
-   ],
-   "prio": 1,
-   "tags": {
-    "候選": {
-     "pattern": "三角收斂",
-     "score": 92.4
-    }
-   },
-   "ctx": {
-    "prev_close": 4220.0,
-    "sum4": 16580.0,
-    "sum9": 35380.0,
-    "sum19": 71750.0,
-    "ma5_prev": 4106.0,
-    "ma20_prev": 3743.0,
-    "above20": true,
-    "vol20": 4000.75,
-    "amount20": 15327326567.25
-   }
-  },
-  "6214": {
-   "name": "精誠",
-   "market": "TSE",
-   "groups": [
-    "資訊服務"
-   ],
-   "prio": 1,
-   "tags": {
-    "候選": {
-     "pattern": "三角收斂",
-     "score": 71.7
-    }
-   },
-   "ctx": {
-    "prev_close": 188.5,
-    "sum4": 732.0,
-    "sum9": 1596.0,
-    "sum19": 3396.0,
-    "ma5_prev": 181.6,
-    "ma20_prev": 178.75,
-    "above20": true,
-    "vol20": 1395.65,
-    "amount20": 256842005.3
-   }
-  },
-  "6416": {
-   "name": "瑞祺電通",
-   "market": "TSE",
-   "groups": [
-    "通信網路"
-   ],
-   "prio": 1,
-   "tags": {
-    "候選": {
-     "pattern": "三角收斂",
-     "score": 67.7
-    }
-   },
-   "ctx": {
-    "prev_close": 134.0,
-    "sum4": 487.5,
-    "sum9": 1019.5,
-    "sum19": 2106.5,
-    "ma5_prev": 118.7,
-    "ma20_prev": 110.45,
-    "above20": true,
-    "vol20": 1246.1,
-    "amount20": 145836161.7
-   }
-  },
-  "4583": {
-   "name": "台灣精銳",
-   "market": "TSE",
-   "groups": [
-    "電機機械"
-   ],
-   "prio": 1,
-   "tags": {
-    "候選": {
-     "pattern": "三角收斂",
-     "score": 74.1
-    }
-   },
-   "ctx": {
-    "prev_close": 391.5,
-    "sum4": 1505.0,
-    "sum9": 3239.5,
-    "sum19": 6632.0,
-    "ma5_prev": 375.2,
-    "ma20_prev": 348.6,
-    "above20": true,
-    "vol20": 192.1,
-    "amount20": 67060305.1
-   }
-  },
-  "4571": {
-   "name": "鈞興-KY",
-   "market": "TSE",
-   "groups": [
-    "電機機械"
-   ],
-   "prio": 1,
-   "tags": {
-    "候選": {
-     "pattern": "三角收斂",
-     "score": 85.8
-    }
-   },
-   "ctx": {
-    "prev_close": 172.5,
-    "sum4": 671.0,
-    "sum9": 1439.5,
-    "sum19": 2923.0,
-    "ma5_prev": 166.3,
-    "ma20_prev": 153.7,
-    "above20": true,
-    "vol20": 224.25,
-    "amount20": 35547215.6
-   }
-  }
- },
+ "watch": {},
  "strong_groups": {
   "食品": {
    "n": 7,
-   "strong_n": 4,
+   "strong_n": 7,
    "strong": true,
    "leader": "1232"
   },
+  "塑膠": {
+   "n": 6,
+   "strong_n": 4,
+   "strong": true,
+   "leader": "1301"
+  },
   "建材營造": {
-   "n": 19,
-   "strong_n": 13,
+   "n": 18,
+   "strong_n": 18,
    "strong": true,
    "leader": "2597"
   },
   "汽車": {
    "n": 14,
-   "strong_n": 8,
+   "strong_n": 13,
    "strong": true,
    "leader": "2207"
   },
   "其他": {
-   "n": 22,
-   "strong_n": 10,
+   "n": 20,
+   "strong_n": 17,
    "strong": true,
    "leader": "6199"
   },
   "紡織": {
    "n": 7,
-   "strong_n": 4,
+   "strong_n": 7,
    "strong": true,
    "leader": "1476"
   },
+  "運動休閒": {
+   "n": 9,
+   "strong_n": 9,
+   "strong": true,
+   "leader": "6670"
+  },
   "電子零組件": {
-   "n": 117,
-   "strong_n": 101,
+   "n": 116,
+   "strong_n": 71,
    "strong": true,
    "leader": "5457"
   },
   "電機機械": {
    "n": 34,
-   "strong_n": 28,
+   "strong_n": 26,
    "strong": true,
    "leader": "4571"
   },
+  "電器電纜": {
+   "n": 5,
+   "strong_n": 4,
+   "strong": true,
+   "leader": "1605"
+  },
   "生技醫療": {
-   "n": 30,
-   "strong_n": 16,
+   "n": 28,
+   "strong_n": 26,
    "strong": true,
    "leader": "4174"
   },
   "化學": {
    "n": 27,
-   "strong_n": 16,
+   "strong_n": 22,
    "strong": true,
    "leader": "4755"
   },
   "鋼鐵": {
-   "n": 18,
-   "strong_n": 9,
+   "n": 17,
+   "strong_n": 14,
    "strong": true,
    "leader": "8415"
   },
   "綠能環保": {
-   "n": 14,
-   "strong_n": 7,
+   "n": 15,
+   "strong_n": 9,
    "strong": true,
    "leader": "3708"
   },
+  "橡膠": {
+   "n": 4,
+   "strong_n": 4,
+   "strong": true,
+   "leader": "2105"
+  },
   "航運": {
    "n": 21,
-   "strong_n": 11,
+   "strong_n": 19,
    "strong": true,
    "leader": "2618"
   },
   "電腦週邊": {
    "n": 59,
-   "strong_n": 45,
+   "strong_n": 37,
    "strong": true,
-   "leader": "4916"
+   "leader": "5490"
   },
   "半導體": {
    "n": 141,
-   "strong_n": 116,
+   "strong_n": 76,
    "strong": true,
    "leader": "3661"
   },
   "其他電子": {
    "n": 46,
-   "strong_n": 40,
+   "strong_n": 31,
    "strong": true,
-   "leader": "3285"
+   "leader": "6146"
   },
   "通信網路": {
-   "n": 44,
-   "strong_n": 38,
+   "n": 45,
+   "strong_n": 37,
    "strong": true,
    "leader": "7717"
   },
   "光電": {
-   "n": 60,
-   "strong_n": 51,
+   "n": 59,
+   "strong_n": 23,
    "strong": true,
    "leader": "2466"
   },
   "電子通路": {
    "n": 17,
-   "strong_n": 10,
+   "strong_n": 13,
    "strong": true,
    "leader": "2347"
   },
   "資訊服務": {
-   "n": 22,
-   "strong_n": 22,
+   "n": 23,
+   "strong_n": 23,
    "strong": true,
    "leader": "2453"
   },
+  "觀光餐旅": {
+   "n": 5,
+   "strong_n": 5,
+   "strong": true,
+   "leader": "2723"
+  },
+  "金融保險": {
+   "n": 29,
+   "strong_n": 21,
+   "strong": true,
+   "leader": "2886"
+  },
+  "貿易百貨": {
+   "n": 4,
+   "strong_n": 4,
+   "strong": true,
+   "leader": "2903"
+  },
   "數位雲端": {
-   "n": 13,
-   "strong_n": 11,
+   "n": 12,
+   "strong_n": 10,
    "strong": true,
    "leader": "6614"
   },
   "概念:CPO": {
    "n": 5,
-   "strong_n": 5,
-   "strong": true,
-   "leader": "4979"
-  },
-  "概念:機殼": {
-   "n": 4,
    "strong_n": 4,
    "strong": true,
-   "leader": "8210"
+   "leader": "4979"
   }
  },
- "n_universe": 813
+ "n_universe": 805
 }
