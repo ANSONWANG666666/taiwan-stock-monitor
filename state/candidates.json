@@ -1,43 +1,104 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "candidates": [],
  "observe": [
   {
    "pattern": "穿山二龍",
    "entry_type": "收盤進場",
-   "base": 164.5,
-   "price": 164.5,
-   "swing_high": 244.5,
-   "swing_low": 168.0,
-   "pattern_high": 244.5,
-   "pattern_low": 122.5,
-   "a_rally": 0.4553571428571428,
-   "a_amp": 0.9959183673469387,
-   "rally_date": "2026-10-21",
-   "break_date": "2026-12-07",
-   "score": 65.3,
-   "reason": "第1階段漲 46%（09-17→10-21），12-07 跌破 20MA，今日紅K +7.9%站回",
-   "code": "5475",
-   "name": "德宏",
-   "date": "2026-12-11",
-   "market": "OTC",
+   "base": 4040.0,
+   "price": 4040.0,
+   "swing_high": 4570.0,
+   "swing_low": 2665.0,
+   "pattern_high": 4570.0,
+   "pattern_low": 3745.0,
+   "a_rally": 0.7148217636022514,
+   "a_amp": 0.22029372496662214,
+   "rally_date": "2026-12-04",
+   "break_date": "2026-12-11",
+   "score": 88.1,
+   "reason": "第1階段漲 71%（11-06→12-04），12-11 跌破 20MA，今日紅K +7.3%站回",
+   "code": "3661",
+   "name": "世芯-KY",
+   "date": "2026-12-14",
+   "market": "TSE",
    "groups": [
-    "電子零組件"
+    "半導體"
    ],
    "targets": {
-    "rally": 201.953125,
-    "amp": 246.4142857142857
+    "rally": 5483.939962476547,
+    "amp": 4484.993324432577
+   },
+   "leader_of": [
+    "半導體"
+   ]
+  },
+  {
+   "pattern": "穿山二龍",
+   "entry_type": "收盤進場",
+   "base": 70.5,
+   "price": 70.5,
+   "swing_high": 83.8,
+   "swing_low": 25.45,
+   "pattern_high": 83.8,
+   "pattern_low": 61.6,
+   "a_rally": 2.2927308447937134,
+   "a_amp": 0.36038961038961026,
+   "rally_date": "2026-11-16",
+   "break_date": "2026-12-11",
+   "score": 84.1,
+   "reason": "第1階段漲 229%（09-15→11-16），12-11 跌破 20MA，今日紅K +4.6%站回",
+   "code": "2033",
+   "name": "佳大",
+   "date": "2026-12-14",
+   "market": "TSE",
+   "groups": [
+    "鋼鐵"
+   ],
+   "targets": {
+    "rally": 151.31876227897837,
+    "amp": 83.20373376623377
+   },
+   "leader_of": []
+  },
+  {
+   "pattern": "穿山二龍",
+   "entry_type": "收盤進場",
+   "base": 47.2,
+   "price": 47.2,
+   "swing_high": 63.5,
+   "swing_low": 42.95,
+   "pattern_high": 63.5,
+   "pattern_low": 38.05,
+   "a_rally": 0.47846332945285197,
+   "a_amp": 0.6688567674113011,
+   "rally_date": "2026-11-12",
+   "break_date": "2026-12-11",
+   "score": 68.8,
+   "reason": "第1階段漲 48%（11-06→11-12），12-11 跌破 20MA，今日紅K +6.4%站回",
+   "code": "6112",
+   "name": "邁達特",
+   "date": "2026-12-14",
+   "market": "TSE",
+   "groups": [
+    "資訊服務"
+   ],
+   "targets": {
+    "rally": 58.491734575087314,
+    "amp": 62.98501971090671
    },
    "leader_of": []
   }
  ],
  "held_back": {
-  "market": 3,
-  "group": 0,
+  "market": 4,
+  "group": 2,
   "top_n": 0
  },
  "market_ok": false,
- "rotations": [],
+ "rotations": [
+  "其他電子：耕興 連 3 天未創高，領頭羊換成 安普新（6743）",
+  "資訊服務：訊達 連 3 天未創高，領頭羊換成 關貿（6183）"
+ ],
  "watch": {},
  "strong_groups": {
   "食品": {
@@ -47,20 +108,20 @@
    "leader": "1232"
   },
   "建材營造": {
-   "n": 17,
-   "strong_n": 17,
+   "n": 16,
+   "strong_n": 14,
    "strong": true,
    "leader": "2548"
   },
   "汽車": {
    "n": 14,
-   "strong_n": 13,
+   "strong_n": 12,
    "strong": true,
    "leader": "2254"
   },
   "其他": {
    "n": 21,
-   "strong_n": 19,
+   "strong_n": 16,
    "strong": true,
    "leader": "6199"
   },
@@ -76,15 +137,9 @@
    "strong": true,
    "leader": "6670"
   },
-  "電子零組件": {
-   "n": 110,
-   "strong_n": 36,
-   "strong": true,
-   "leader": "2355"
-  },
   "電機機械": {
    "n": 32,
-   "strong_n": 25,
+   "strong_n": 23,
    "strong": true,
    "leader": "4571"
   },
@@ -95,34 +150,28 @@
    "leader": "1605"
   },
   "生技醫療": {
-   "n": 28,
-   "strong_n": 27,
+   "n": 27,
+   "strong_n": 26,
    "strong": true,
    "leader": "4174"
   },
   "化學": {
-   "n": 24,
-   "strong_n": 14,
+   "n": 23,
+   "strong_n": 11,
    "strong": true,
    "leader": "4755"
   },
   "鋼鐵": {
    "n": 17,
-   "strong_n": 16,
+   "strong_n": 14,
    "strong": true,
    "leader": "8415"
   },
   "綠能環保": {
-   "n": 14,
+   "n": 13,
    "strong_n": 11,
    "strong": true,
    "leader": "3708"
-  },
-  "橡膠": {
-   "n": 4,
-   "strong_n": 4,
-   "strong": true,
-   "leader": "2105"
   },
   "航運": {
    "n": 19,
@@ -131,46 +180,46 @@
    "leader": "2618"
   },
   "電腦週邊": {
-   "n": 58,
-   "strong_n": 40,
+   "n": 59,
+   "strong_n": 33,
    "strong": true,
    "leader": "5490"
   },
   "半導體": {
-   "n": 140,
-   "strong_n": 56,
+   "n": 138,
+   "strong_n": 47,
    "strong": true,
    "leader": "3661"
   },
   "其他電子": {
    "n": 44,
-   "strong_n": 29,
+   "strong_n": 25,
    "strong": true,
-   "leader": "6146"
+   "leader": "6743"
   },
   "通信網路": {
    "n": 44,
-   "strong_n": 31,
+   "strong_n": 23,
    "strong": true,
    "leader": "6245"
   },
   "光電": {
-   "n": 56,
+   "n": 55,
    "strong_n": 21,
    "strong": true,
    "leader": "3051"
   },
   "電子通路": {
    "n": 16,
-   "strong_n": 13,
+   "strong_n": 10,
    "strong": true,
    "leader": "2347"
   },
   "資訊服務": {
-   "n": 24,
-   "strong_n": 17,
+   "n": 25,
+   "strong_n": 22,
    "strong": true,
-   "leader": "6140"
+   "leader": "6183"
   },
   "觀光餐旅": {
    "n": 4,
@@ -179,17 +228,17 @@
    "leader": "2707"
   },
   "金融保險": {
-   "n": 29,
-   "strong_n": 27,
+   "n": 28,
+   "strong_n": 21,
    "strong": true,
    "leader": "2886"
   },
   "數位雲端": {
    "n": 14,
-   "strong_n": 11,
+   "strong_n": 10,
    "strong": true,
    "leader": "6614"
   }
  },
- "n_universe": 778
+ "n_universe": 770
 }
