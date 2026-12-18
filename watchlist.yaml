@@ -314,6 +314,11 @@ watchlist:
       rules:
         - {type: break_ma, days: 200}
         - {type: foreign_net_sell_streak, days: 10}
+    review:
+      status: 待複核
+      since: 2026-12-18
+      until: 外資連賣中止，且收盤站回 200MA
+      note: 2026-12-16 收 53 跌破 200MA（64.87，乖離 -18.3%），break_ma 觸發；外資連賣 10 日（門檻 10），foreign_net_sell_streak 觸發，近 5 日 -592、-418、-342、-763、-766 張（核實檔 2026-12-16，外資資料至 2026-12-17）。老闆 2026-12-18 決定標記待複核，不移出。
   - code: "1815"
     name: 富喬
     added: 2026-10-27
