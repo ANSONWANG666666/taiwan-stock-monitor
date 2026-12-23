@@ -1,46 +1,44 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "candidates": [],
  "observe": [
   {
    "pattern": "穿山二龍",
    "entry_type": "收盤進場",
-   "base": 55.2,
-   "price": 55.2,
-   "swing_high": 65.3,
-   "swing_low": 40.4,
-   "pattern_high": 65.3,
-   "pattern_low": 46.85,
-   "a_rally": 0.6163366336633662,
-   "a_amp": 0.39381003201707565,
+   "base": 11.3,
+   "price": 11.3,
+   "swing_high": 12.55,
+   "swing_low": 9.27,
+   "pattern_high": 12.55,
+   "pattern_low": 9.35,
+   "a_rally": 0.353829557713053,
+   "a_amp": 0.34224598930481287,
    "rally_date": "2026-12-01",
-   "break_date": "2026-12-11",
-   "score": 71.3,
-   "reason": "第1階段漲 62%（11-06→12-01），12-11 跌破 20MA，今日紅K +7.4%站回",
-   "code": "2413",
-   "name": "環科",
-   "date": "2026-12-22",
+   "break_date": "2026-12-07",
+   "score": 62.4,
+   "reason": "第1階段漲 35%（11-06→12-01），12-07 跌破 20MA，今日紅K +9.2%站回",
+   "code": "2323",
+   "name": "中環",
+   "date": "2026-12-23",
    "market": "TSE",
    "groups": [
-    "電子零組件"
+    "光電"
    ],
    "targets": {
-    "rally": 72.21089108910891,
-    "amp": 66.06915688367128
+    "rally": 13.29913700107875,
+    "amp": 13.233689839572193
    },
    "leader_of": []
   }
  ],
  "held_back": {
-  "market": 27,
-  "group": 4,
+  "market": 8,
+  "group": 1,
   "top_n": 0
  },
  "market_ok": false,
  "rotations": [
-  "電子零組件：三一東林 連 3 天未創高，領頭羊換成 競國（6108）",
-  "鋼鐵：大國鋼 連 3 天未創高，領頭羊換成 豐達科（3004）",
-  "概念:無人機：昇達科 連 3 天未創高，領頭羊換成 長榮航太（2645）"
+  "數位雲端：資拓宏宇 連 3 天未創高，領頭羊換成 中華資安（7765）"
  ],
  "watch": {},
  "strong_groups": {
@@ -52,7 +50,7 @@
   },
   "建材營造": {
    "n": 16,
-   "strong_n": 9,
+   "strong_n": 13,
    "strong": true,
    "leader": "2548"
   },
@@ -63,8 +61,8 @@
    "leader": "2254"
   },
   "其他": {
-   "n": 11,
-   "strong_n": 7,
+   "n": 12,
+   "strong_n": 6,
    "strong": true,
    "leader": "6199"
   },
@@ -76,19 +74,19 @@
   },
   "運動休閒": {
    "n": 7,
-   "strong_n": 4,
+   "strong_n": 5,
    "strong": true,
    "leader": "6670"
   },
   "電子零組件": {
    "n": 67,
-   "strong_n": 38,
+   "strong_n": 25,
    "strong": true,
    "leader": "6108"
   },
   "電機機械": {
    "n": 23,
-   "strong_n": 20,
+   "strong_n": 19,
    "strong": true,
    "leader": "4576"
   },
@@ -100,13 +98,13 @@
   },
   "化學": {
    "n": 19,
-   "strong_n": 9,
+   "strong_n": 8,
    "strong": true,
    "leader": "4755"
   },
   "鋼鐵": {
    "n": 9,
-   "strong_n": 6,
+   "strong_n": 7,
    "strong": true,
    "leader": "3004"
   },
@@ -117,38 +115,38 @@
    "leader": "7786"
   },
   "航運": {
-   "n": 18,
-   "strong_n": 15,
+   "n": 17,
+   "strong_n": 13,
    "strong": true,
    "leader": "2645"
   },
   "電腦週邊": {
    "n": 40,
-   "strong_n": 35,
+   "strong_n": 33,
    "strong": true,
    "leader": "5490"
   },
   "半導體": {
    "n": 74,
-   "strong_n": 64,
+   "strong_n": 39,
    "strong": true,
    "leader": "6423"
   },
   "其他電子": {
    "n": 24,
-   "strong_n": 17,
+   "strong_n": 16,
    "strong": true,
    "leader": "2464"
   },
   "通信網路": {
-   "n": 24,
-   "strong_n": 22,
+   "n": 25,
+   "strong_n": 21,
    "strong": true,
    "leader": "6245"
   },
   "光電": {
    "n": 39,
-   "strong_n": 23,
+   "strong_n": 14,
    "strong": true,
    "leader": "3051"
   },
@@ -160,21 +158,21 @@
   },
   "資訊服務": {
    "n": 9,
-   "strong_n": 9,
+   "strong_n": 8,
    "strong": true,
    "leader": "3029"
+  },
+  "金融保險": {
+   "n": 25,
+   "strong_n": 13,
+   "strong": true,
+   "leader": "2886"
   },
   "數位雲端": {
    "n": 6,
    "strong_n": 6,
    "strong": true,
-   "leader": "6614"
-  },
-  "概念:CPO": {
-   "n": 5,
-   "strong_n": 5,
-   "strong": true,
-   "leader": "4979"
+   "leader": "7765"
   },
   "概念:無人機": {
    "n": 4,
