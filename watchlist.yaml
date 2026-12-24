@@ -250,6 +250,11 @@ watchlist:
       rules:
         - {type: break_ma, days: 200}
         - {type: foreign_net_sell_streak, days: 10}
+    review:
+      status: 待複核
+      since: 2026-12-24
+      until: 外資連賣中止，且收盤站回 200MA
+      note: 2026-12-22 收 304 跌破 200MA（453.11，乖離 -32.91%），break_ma 觸發；外資連賣 10 日（門檻 10），foreign_net_sell_streak 觸發，近 5 日 -744、-9、-20、-126、-256 張（核實檔 close_date 2026-12-22，外資資料至 2026-12-23）。thesis 與推翻條件 text 仍待補。老闆 2026-12-24 決定標記待複核，不移出。
   - code: "6213"
     name: 聯茂
     added: 2026-10-27
