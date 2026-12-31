@@ -1,67 +1,67 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "candidates": [
   {
    "pattern": "三角收斂",
    "entry_type": "收盤進場",
-   "base": 60.5,
-   "price": 60.5,
-   "swing_high": 58.8,
-   "swing_low": 40.95,
-   "pattern_high": 58.8,
-   "pattern_low": 40.35,
-   "a_rally": 0.4358974358974357,
-   "a_amp": 0.45724907063197007,
+   "base": 22.1,
+   "price": 22.1,
+   "swing_high": 23.7,
+   "swing_low": 19.85,
+   "pattern_high": 23.7,
+   "pattern_low": 20.05,
+   "a_rally": 0.19395465994962202,
+   "a_amp": 0.1820448877805485,
    "tri_kind": "對稱三角",
-   "bars": 60,
-   "score": 83.7,
-   "reason": "對稱三角整理 60 天，今日帶量 8.3 倍突破上緣",
-   "code": "6470",
-   "name": "宇智",
-   "date": "2026-12-30",
-   "market": "OTC",
-   "groups": [
-    "通信網路"
-   ],
-   "targets": {
-    "rally": 73.68589743589743,
-    "amp": 74.33178438661709
-   },
-   "leader_of": []
-  },
-  {
-   "pattern": "三角收斂",
-   "entry_type": "收盤進場",
-   "base": 23.55,
-   "price": 23.55,
-   "swing_high": 24.4,
-   "swing_low": 19.15,
-   "pattern_high": 24.4,
-   "pattern_low": 19.3,
-   "a_rally": 0.2741514360313315,
-   "a_amp": 0.26424870466321226,
-   "tri_kind": "上升三角",
-   "bars": 60,
-   "score": 83.1,
-   "reason": "上升三角整理 60 天，今日帶量 2.4 倍突破上緣",
-   "code": "3703",
-   "name": "欣陸",
-   "date": "2026-12-30",
+   "bars": 45,
+   "score": 74.4,
+   "reason": "對稱三角整理 45 天，今日帶量 1.7 倍突破上緣",
+   "code": "2610",
+   "name": "華航",
+   "date": "2026-12-31",
    "market": "TSE",
    "groups": [
-    "建材營造"
+    "航運"
    ],
    "targets": {
-    "rally": 26.778133159268933,
-    "amp": 26.66152849740933
+    "rally": 24.24319899244332,
+    "amp": 24.111596009975063
    },
    "leader_of": []
   },
   {
    "pattern": "三角收斂",
    "entry_type": "收盤進場",
-   "base": 200.5,
-   "price": 200.5,
+   "base": 53.7,
+   "price": 53.7,
+   "swing_high": 63.5,
+   "swing_low": 37.0,
+   "pattern_high": 63.5,
+   "pattern_low": 38.05,
+   "a_rally": 0.7162162162162162,
+   "a_amp": 0.6688567674113011,
+   "tri_kind": "對稱三角",
+   "bars": 45,
+   "score": 74.3,
+   "reason": "對稱三角整理 45 天，今日帶量 2.2 倍突破上緣",
+   "code": "6112",
+   "name": "邁達特",
+   "date": "2026-12-31",
+   "market": "TSE",
+   "groups": [
+    "資訊服務"
+   ],
+   "targets": {
+    "rally": 72.93040540540541,
+    "amp": 71.65880420499344
+   },
+   "leader_of": []
+  },
+  {
+   "pattern": "三角收斂",
+   "entry_type": "收盤進場",
+   "base": 209.0,
+   "price": 209.0,
    "swing_high": 224.0,
    "swing_low": 158.0,
    "pattern_high": 224.0,
@@ -70,74 +70,74 @@
    "a_amp": 0.5135135135135136,
    "tri_kind": "對稱三角",
    "bars": 45,
-   "score": 74.5,
-   "reason": "對稱三角整理 45 天，今日帶量 2.1 倍突破上緣",
+   "score": 74.3,
+   "reason": "對稱三角整理 45 天，今日帶量 1.8 倍突破上緣",
    "code": "3570",
    "name": "大塚",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "market": "OTC",
    "groups": [
     "資訊服務"
    ],
    "targets": {
-    "rally": 242.376582278481,
-    "amp": 251.97972972972974
+    "rally": 252.65189873417722,
+    "amp": 262.6621621621622
    },
    "leader_of": []
   },
   {
    "pattern": "三角收斂",
    "entry_type": "收盤進場",
-   "base": 211.0,
-   "price": 211.0,
-   "swing_high": 212.5,
-   "swing_low": 54.9,
-   "pattern_high": 212.5,
-   "pattern_low": 124.0,
-   "a_rally": 2.870673952641166,
-   "a_amp": 0.7137096774193548,
-   "tri_kind": "上升三角",
-   "bars": 40,
-   "score": 71.2,
-   "reason": "上升三角整理 40 天，今日帶量 2.3 倍突破上緣",
-   "code": "8099",
-   "name": "大世科",
-   "date": "2026-12-30",
-   "market": "OTC",
-   "groups": [
-    "資訊服務"
-   ],
-   "targets": {
-    "rally": 513.8561020036431,
-    "amp": 286.29637096774195
-   },
-   "leader_of": []
-  },
-  {
-   "pattern": "三角收斂",
-   "entry_type": "收盤進場",
-   "base": 62.5,
-   "price": 62.5,
-   "swing_high": 64.6,
-   "swing_low": 50.0,
-   "pattern_high": 64.6,
-   "pattern_low": 52.1,
-   "a_rally": 0.2919999999999998,
-   "a_amp": 0.23992322456813797,
+   "base": 659.0,
+   "price": 659.0,
+   "swing_high": 675.0,
+   "swing_low": 633.0,
+   "pattern_high": 675.0,
+   "pattern_low": 476.0,
+   "a_rally": 0.06635071090047395,
+   "a_amp": 0.41806722689075637,
    "tri_kind": "對稱三角",
-   "bars": 40,
-   "score": 70.5,
-   "reason": "對稱三角整理 40 天，今日帶量 1.7 倍突破上緣",
-   "code": "2609",
-   "name": "陽明",
-   "date": "2026-12-30",
+   "bars": 45,
+   "score": 74.2,
+   "reason": "對稱三角整理 45 天，今日帶量 4.7 倍突破上緣",
+   "code": "6139",
+   "name": "亞翔",
+   "date": "2026-12-31",
    "market": "TSE",
    "groups": [
-    "航運"
+    "其他電子"
    ],
    "targets": {
-    "rally": 71.625,
-    "amp": 69.9976007677543
+    "rally": 680.8625592417062,
+    "amp": 796.7531512605043
+   },
+   "leader_of": []
+  },
+  {
+   "pattern": "三角收斂",
+   "entry_type": "收盤進場",
+   "base": 148.0,
+   "price": 148.0,
+   "swing_high": 154.0,
+   "swing_low": 147.5,
+   "pattern_high": 154.0,
+   "pattern_low": 127.0,
+   "a_rally": 0.04406779661016946,
+   "a_amp": 0.21259842519685046,
+   "tri_kind": "對稱三角",
+   "bars": 40,
+   "score": 71.1,
+   "reason": "對稱三角整理 40 天，今日帶量 2.1 倍突破上緣",
+   "code": "1513",
+   "name": "中興電",
+   "date": "2026-12-31",
+   "market": "TSE",
+   "groups": [
+    "電機機械"
+   ],
+   "targets": {
+    "rally": 151.26101694915255,
+    "amp": 163.73228346456693
    },
    "leader_of": []
   }
@@ -145,214 +145,183 @@
  "observe": [
   {
    "pattern": "穿山二龍",
-   "entry_type": "次日開盤進場",
-   "base": 81.4,
-   "price": 81.4,
-   "swing_high": 113.0,
-   "swing_low": 43.75073115860517,
-   "pattern_high": 113.0,
-   "pattern_low": 63.9,
-   "a_rally": 1.5828139783619237,
-   "a_amp": 0.7683881064162754,
-   "rally_date": "2026-11-16",
-   "break_date": "2026-12-28",
-   "score": 94.5,
-   "reason": "第1階段漲 158%（10-02→11-16），12-28 跌破 20MA，今日漲停站回",
-   "code": "6751",
-   "name": "智聯服務",
-   "date": "2026-12-30",
-   "market": "OTC",
-   "groups": [
-    "資訊服務"
-   ],
-   "targets": {
-    "rally": 145.82052891933031,
-    "amp": 112.67339593114242
-   },
-   "leader_of": []
-  },
-  {
-   "pattern": "穿山二龍",
-   "entry_type": "次日開盤進場",
-   "base": 15.1,
-   "price": 15.1,
-   "swing_high": 21.1,
-   "swing_low": 11.1,
-   "pattern_high": 21.1,
-   "pattern_low": 13.0,
-   "a_rally": 0.900900900900901,
-   "a_amp": 0.6230769230769231,
-   "rally_date": "2026-11-12",
-   "break_date": "2026-12-10",
-   "score": 90.8,
-   "reason": "第1階段漲 90%（09-16→11-12），12-10 跌破 20MA，今日漲停站回",
-   "code": "1416",
-   "name": "廣豐",
-   "date": "2026-12-30",
+   "entry_type": "收盤進場",
+   "base": 484.5,
+   "price": 484.5,
+   "swing_high": 552.0,
+   "swing_low": 260.0,
+   "pattern_high": 552.0,
+   "pattern_low": 406.0,
+   "a_rally": 1.123076923076923,
+   "a_amp": 0.35960591133004915,
+   "rally_date": "2026-12-10",
+   "break_date": "2026-12-18",
+   "score": 84.0,
+   "reason": "第1階段漲 112%（09-17→12-10），12-18 跌破 20MA，今日紅K +3.3%站回",
+   "code": "6957",
+   "name": "裕慶-KY",
+   "date": "2026-12-31",
    "market": "TSE",
    "groups": [
     "其他"
    ],
    "targets": {
-    "rally": 21.901801801801803,
-    "amp": 19.80423076923077
+    "rally": 756.5653846153846,
+    "amp": 571.6145320197044
    },
    "leader_of": []
   },
   {
    "pattern": "穿山二龍",
-   "entry_type": "次日開盤進場",
-   "base": 97.1,
-   "price": 97.1,
-   "swing_high": 149.0,
-   "swing_low": 83.2,
-   "pattern_high": 149.0,
-   "pattern_low": 62.7,
-   "a_rally": 0.7908653846153846,
-   "a_amp": 1.3763955342902712,
-   "rally_date": "2026-10-07",
-   "break_date": "2026-12-21",
-   "score": 87.5,
-   "reason": "第1階段漲 79%（09-21→10-07），12-21 跌破 20MA，今日漲停站回",
-   "code": "4556",
-   "name": "旭然",
-   "date": "2026-12-30",
+   "entry_type": "收盤進場",
+   "base": 43.85,
+   "price": 43.85,
+   "swing_high": 65.2,
+   "swing_low": 38.05,
+   "pattern_high": 65.2,
+   "pattern_low": 34.1,
+   "a_rally": 0.7135348226018399,
+   "a_amp": 0.9120234604105573,
+   "rally_date": "2026-11-13",
+   "break_date": "2026-12-30",
+   "score": 75.8,
+   "reason": "第1階段漲 71%（10-08→11-13），12-30 跌破 20MA，今日紅K +7.3%站回",
+   "code": "6609",
+   "name": "瀧澤科",
+   "date": "2026-12-31",
    "market": "OTC",
    "groups": [
-    "其他"
+    "電機機械"
    ],
    "targets": {
-    "rally": 135.49651442307692,
-    "amp": 163.92400318979264
+    "rally": 59.49425098554535,
+    "amp": 63.84611436950147
    },
    "leader_of": []
   },
   {
    "pattern": "穿山二龍",
    "entry_type": "次日開盤進場",
-   "base": 84.1,
-   "price": 84.1,
-   "swing_high": 93.5,
-   "swing_low": 57.0,
-   "pattern_high": 93.5,
-   "pattern_low": 72.4,
-   "a_rally": 0.6403508771929824,
-   "a_amp": 0.29143646408839774,
+   "base": 207.0,
+   "price": 207.0,
+   "swing_high": 468.0,
+   "swing_low": 337.5,
+   "pattern_high": 468.0,
+   "pattern_low": 150.0,
+   "a_rally": 0.3866666666666667,
+   "a_amp": 2.12,
+   "rally_date": "2026-09-22",
+   "break_date": "2026-12-11",
+   "score": 74.7,
+   "reason": "第1階段漲 39%（09-11→09-22），12-11 跌破 20MA，今日漲停站回",
+   "code": "6538",
+   "name": "倉和",
+   "date": "2026-12-31",
+   "market": "OTC",
+   "groups": [
+    "電子零組件"
+   ],
+   "targets": {
+    "rally": 247.02,
+    "amp": 426.42
+   },
+   "leader_of": []
+  },
+  {
+   "pattern": "穿山二龍",
+   "entry_type": "收盤進場",
+   "base": 79.4,
+   "price": 79.4,
+   "swing_high": 88.8,
+   "swing_low": 54.8,
+   "pattern_high": 88.8,
+   "pattern_low": 73.7,
+   "a_rally": 0.6204379562043796,
+   "a_amp": 0.20488466757123458,
+   "rally_date": "2026-12-18",
+   "break_date": "2026-12-30",
+   "score": 72.3,
+   "reason": "第1階段漲 62%（11-26→12-18），12-30 跌破 20MA，今日紅K +3.8%站回",
+   "code": "6919",
+   "name": "康霈*",
+   "date": "2026-12-31",
+   "market": "TSE",
+   "groups": [
+    "生技醫療"
+   ],
+   "targets": {
+    "rally": 104.03138686131388,
+    "amp": 87.53392130257802
+   },
+   "leader_of": []
+  },
+  {
+   "pattern": "穿山二龍",
+   "entry_type": "收盤進場",
+   "base": 388.0,
+   "price": 388.0,
+   "swing_high": 405.5,
+   "swing_low": 270.5,
+   "pattern_high": 405.5,
+   "pattern_low": 369.0,
+   "a_rally": 0.4990757855822552,
+   "a_amp": 0.09891598915989164,
    "rally_date": "2026-12-22",
    "break_date": "2026-12-28",
-   "score": 83.7,
-   "reason": "第1階段漲 64%（11-20→12-22），12-28 跌破 20MA，今日漲停站回",
-   "code": "6874",
-   "name": "倍力",
-   "date": "2026-12-30",
-   "market": "OTC",
-   "groups": [
-    "資訊服務"
-   ],
-   "targets": {
-    "rally": 111.0267543859649,
-    "amp": 96.35490331491712
-   },
-   "leader_of": []
-  },
-  {
-   "pattern": "穿山二龍",
-   "entry_type": "收盤進場",
-   "base": 48.9,
-   "price": 48.9,
-   "swing_high": 63.5,
-   "swing_low": 42.95,
-   "pattern_high": 63.5,
-   "pattern_low": 38.05,
-   "a_rally": 0.47846332945285197,
-   "a_amp": 0.6688567674113011,
-   "rally_date": "2026-11-12",
-   "break_date": "2026-12-24",
-   "score": 68.9,
-   "reason": "第1階段漲 48%（11-06→11-12），12-24 跌破 20MA，今日紅K +8.2%站回",
-   "code": "6112",
-   "name": "邁達特",
-   "date": "2026-12-30",
+   "score": 70.0,
+   "reason": "第1階段漲 50%（09-30→12-22），12-28 跌破 20MA，今日紅K +3.6%站回",
+   "code": "1476",
+   "name": "儒鴻",
+   "date": "2026-12-31",
    "market": "TSE",
    "groups": [
-    "資訊服務"
+    "紡織"
    ],
    "targets": {
-    "rally": 60.598428405122235,
-    "amp": 65.25354796320632
-   },
-   "leader_of": []
-  },
-  {
-   "pattern": "穿山二龍",
-   "entry_type": "收盤進場",
-   "base": 66.8,
-   "price": 66.8,
-   "swing_high": 69.6,
-   "swing_low": 48.35,
-   "pattern_high": 69.6,
-   "pattern_low": 57.6,
-   "a_rally": 0.4395036194415718,
-   "a_amp": 0.20833333333333326,
-   "rally_date": "2026-12-04",
-   "break_date": "2026-12-24",
-   "score": 67.7,
-   "reason": "第1階段漲 44%（11-06→12-04），12-24 跌破 20MA，今日紅K +7.4%站回",
-   "code": "2453",
-   "name": "凌群",
-   "date": "2026-12-30",
-   "market": "TSE",
-   "groups": [
-    "資訊服務"
-   ],
-   "targets": {
-    "rally": 81.4794208893485,
-    "amp": 73.75833333333333
+    "rally": 484.8207024029575,
+    "amp": 407.18970189701895
    },
    "leader_of": []
   }
  ],
  "held_back": {
   "market": 0,
-  "group": 6,
-  "top_n": 4
+  "group": 12,
+  "top_n": 10
  },
  "market_ok": true,
  "rotations": [
-  "建材營造：華固 連 3 天未創高，領頭羊換成 達欣工（2535）",
-  "化學：4755 連 3 天未創高，領頭羊換成 東鹼（1708）",
-  "綠能環保：7786 連 3 天未創高，領頭羊換成 世紀能源（2072）",
-  "半導體：億而得 連 3 天未創高，領頭羊換成 瑞昱（2379）",
-  "資訊服務：訊連 連 3 天未創高，領頭羊換成 敦陽科（2480）"
+  "生技醫療：視陽 連 3 天未創高，領頭羊換成 藥華藥（6446）",
+  "光電：華晶科 連 3 天未創高，領頭羊換成 冠西電（2466）"
  ],
  "watch": {
-  "8099": {
-   "name": "大世科",
-   "market": "OTC",
+  "6139": {
+   "name": "亞翔",
+   "market": "TSE",
    "groups": [
-    "資訊服務"
+    "其他電子"
    ],
    "prio": 1,
    "tags": {
     "候選": {
      "pattern": "三角收斂",
-     "score": 71.2
+     "score": 74.2
     }
    },
    "ctx": {
-    "prev_close": 211.0,
-    "sum4": 746.5,
-    "sum9": 1621.0,
-    "sum19": 3517.5,
-    "ma5_prev": 181.6,
-    "ma20_prev": 185.2,
+    "prev_close": 659.0,
+    "sum4": 2494.0,
+    "sum9": 5433.0,
+    "sum19": 11022.0,
+    "ma5_prev": 617.2,
+    "ma20_prev": 582.3,
     "above20": true,
-    "vol20": 4959.05,
-    "amount20": 947094691.55
+    "vol20": 1486.2,
+    "amount20": 882508073.55
    }
   },
-  "2609": {
-   "name": "陽明",
+  "2610": {
+   "name": "華航",
    "market": "TSE",
    "groups": [
     "航運"
@@ -361,19 +330,69 @@
    "tags": {
     "候選": {
      "pattern": "三角收斂",
-     "score": 70.5
+     "score": 74.4
     }
    },
    "ctx": {
-    "prev_close": 62.5,
-    "sum4": 243.8,
-    "sum9": 542.5,
-    "sum19": 1113.0,
-    "ma5_prev": 60.8,
-    "ma20_prev": 58.504999999999995,
+    "prev_close": 22.1,
+    "sum4": 84.65,
+    "sum9": 191.4,
+    "sum19": 403.9,
+    "ma5_prev": 21.12,
+    "ma20_prev": 21.277499999999996,
     "above20": true,
-    "vol20": 10858.25,
-    "amount20": 635769678.8
+    "vol20": 28157.25,
+    "amount20": 602572489.7
+   }
+  },
+  "6112": {
+   "name": "邁達特",
+   "market": "TSE",
+   "groups": [
+    "資訊服務"
+   ],
+   "prio": 1,
+   "tags": {
+    "候選": {
+     "pattern": "三角收斂",
+     "score": 74.3
+    }
+   },
+   "ctx": {
+    "prev_close": 53.7,
+    "sum4": 190.65000000000003,
+    "sum9": 427.7,
+    "sum19": 906.6,
+    "ma5_prev": 47.36,
+    "ma20_prev": 47.915000000000006,
+    "above20": true,
+    "vol20": 6511.0,
+    "amount20": 323252137.05
+   }
+  },
+  "1513": {
+   "name": "中興電",
+   "market": "TSE",
+   "groups": [
+    "電機機械"
+   ],
+   "prio": 1,
+   "tags": {
+    "候選": {
+     "pattern": "三角收斂",
+     "score": 71.1
+    }
+   },
+   "ctx": {
+    "prev_close": 148.0,
+    "sum4": 579.5,
+    "sum9": 1276.5,
+    "sum19": 2634.0,
+    "ma5_prev": 143.8,
+    "ma20_prev": 138.775,
+    "above20": true,
+    "vol20": 1424.5,
+    "amount20": 199082949.25
    }
   },
   "3570": {
@@ -386,69 +405,19 @@
    "tags": {
     "候選": {
      "pattern": "三角收斂",
-     "score": 74.5
+     "score": 74.3
     }
    },
    "ctx": {
-    "prev_close": 200.5,
-    "sum4": 760.5,
-    "sum9": 1705.5,
-    "sum19": 3469.0,
-    "ma5_prev": 189.9,
-    "ma20_prev": 182.0,
+    "prev_close": 209.0,
+    "sum4": 784.0,
+    "sum9": 1727.0,
+    "sum19": 3498.5,
+    "ma5_prev": 193.9,
+    "ma20_prev": 183.9,
     "above20": true,
-    "vol20": 206.8,
-    "amount20": 38102986.2
-   }
-  },
-  "6470": {
-   "name": "宇智",
-   "market": "OTC",
-   "groups": [
-    "通信網路"
-   ],
-   "prio": 1,
-   "tags": {
-    "候選": {
-     "pattern": "三角收斂",
-     "score": 83.7
-    }
-   },
-   "ctx": {
-    "prev_close": 60.5,
-    "sum4": 229.10000000000002,
-    "sum9": 453.2,
-    "sum19": 882.7500000000001,
-    "ma5_prev": 55.56,
-    "ma20_prev": 46.2325,
-    "above20": true,
-    "vol20": 581.35,
-    "amount20": 32981312.15
-   }
-  },
-  "3703": {
-   "name": "欣陸",
-   "market": "TSE",
-   "groups": [
-    "建材營造"
-   ],
-   "prio": 1,
-   "tags": {
-    "候選": {
-     "pattern": "三角收斂",
-     "score": 83.1
-    }
-   },
-   "ctx": {
-    "prev_close": 23.55,
-    "sum4": 91.75,
-    "sum9": 203.95000000000002,
-    "sum19": 420.55,
-    "ma5_prev": 22.9,
-    "ma20_prev": 22.07,
-    "above20": true,
-    "vol20": 1083.35,
-    "amount20": 24094934.7
+    "vol20": 217.3,
+    "amount20": 40489359.85
    }
   }
  },
@@ -458,12 +427,6 @@
    "strong_n": 4,
    "strong": true,
    "leader": "1229"
-  },
-  "塑膠": {
-   "n": 5,
-   "strong_n": 4,
-   "strong": true,
-   "leader": "1301"
   },
   "建材營造": {
    "n": 16,
@@ -479,49 +442,49 @@
   },
   "其他": {
    "n": 21,
-   "strong_n": 16,
+   "strong_n": 17,
    "strong": true,
    "leader": "6199"
   },
+  "紡織": {
+   "n": 4,
+   "strong_n": 4,
+   "strong": true,
+   "leader": "1477"
+  },
   "運動休閒": {
    "n": 9,
-   "strong_n": 8,
+   "strong_n": 7,
    "strong": true,
    "leader": "9921"
   },
   "電子零組件": {
-   "n": 101,
-   "strong_n": 42,
+   "n": 99,
+   "strong_n": 62,
    "strong": true,
    "leader": "6108"
   },
   "電機機械": {
    "n": 35,
-   "strong_n": 26,
+   "strong_n": 31,
    "strong": true,
    "leader": "4576"
   },
-  "電器電纜": {
-   "n": 4,
-   "strong_n": 4,
-   "strong": true,
-   "leader": "1605"
-  },
   "生技醫療": {
-   "n": 26,
-   "strong_n": 19,
+   "n": 27,
+   "strong_n": 20,
    "strong": true,
-   "leader": "6782"
+   "leader": "6446"
   },
   "化學": {
    "n": 22,
-   "strong_n": 10,
+   "strong_n": 11,
    "strong": true,
    "leader": "1708"
   },
   "鋼鐵": {
    "n": 12,
-   "strong_n": 10,
+   "strong_n": 8,
    "strong": true,
    "leader": "2033"
   },
@@ -533,55 +496,55 @@
   },
   "航運": {
    "n": 17,
-   "strong_n": 13,
+   "strong_n": 15,
    "strong": true,
    "leader": "6753"
   },
   "電腦週邊": {
    "n": 60,
-   "strong_n": 47,
+   "strong_n": 51,
    "strong": true,
    "leader": "5490"
   },
   "半導體": {
-   "n": 130,
-   "strong_n": 60,
+   "n": 128,
+   "strong_n": 80,
    "strong": true,
    "leader": "2379"
   },
   "其他電子": {
    "n": 43,
-   "strong_n": 28,
+   "strong_n": 36,
    "strong": true,
    "leader": "2464"
   },
   "通信網路": {
-   "n": 52,
-   "strong_n": 38,
+   "n": 51,
+   "strong_n": 41,
    "strong": true,
    "leader": "3704"
   },
   "光電": {
-   "n": 50,
-   "strong_n": 27,
+   "n": 47,
+   "strong_n": 32,
    "strong": true,
-   "leader": "3059"
+   "leader": "2466"
   },
   "電子通路": {
-   "n": 15,
-   "strong_n": 11,
+   "n": 14,
+   "strong_n": 12,
    "strong": true,
    "leader": "3036"
   },
   "資訊服務": {
    "n": 30,
-   "strong_n": 27,
+   "strong_n": 26,
    "strong": true,
    "leader": "2480"
   },
   "數位雲端": {
    "n": 15,
-   "strong_n": 13,
+   "strong_n": 12,
    "strong": true,
    "leader": "7765"
   },
@@ -592,5 +555,5 @@
    "leader": "4979"
   }
  },
- "n_universe": 736
+ "n_universe": 728
 }
